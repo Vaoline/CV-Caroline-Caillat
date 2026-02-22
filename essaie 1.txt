@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV de Caroline</title>
+    <style>
+        /* Style général */
+        body {
+            background-color: #0a0a0a; /* fond noir profond */
+            color: #ffffff;            /* texte blanc */
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Conteneur central */
+        .container {
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+            background-color: #111111; /* fond légèrement différent pour contraste */
+            border-radius: 8px;
+        }
+
+        h1, h2 {
+            color: #f0c674; /* accent couleur dorée */
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            border-bottom: 1px solid #444;
+            padding-bottom: 5px;
+            margin-top: 30px;
+        }
+
+        p, li {
+            color: #dddddd;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        li::before {
+            content: "• ";
+            color: #f0c674;
+        }
+
+        a {
+            color: #f0c674;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Caroline [Nom]</h1>
+        <p><strong>Intermittente du spectacle & Professeur de Pilates</strong></p>
+        <p>Marseille, France</p>
+        <p>Email : <a href="mailto:caroline@example.com">caroline@example.com</a></p>
+
+        <h2>Expérience professionnelle</h2>
+        <ul>
+            <li>Professeur de Pilates – Salle de Camille, Marseille (4 ans)</li>
+            <li>Intermittente du spectacle – Divers projets, 2024</li>
+            <!-- Ajoute d'autres expériences ici -->
+        </ul>
+
+        <h2>Formation</h2>
+        <ul>
+            <li>Diplôme de Pilates – [Nom de l'école]</li>
+            <!-- Ajoute d'autres formations ici -->
+        </ul>
+
+        <h2>Compétences</h2>
+        <ul>
+            <li>Enseignement du Pilates</li>
+            <li>Gestion de projets artistiques</li>
+            <li>Organisation et planification</li>
+            <!-- Ajoute d'autres compétences ici -->
+        </ul>
+
+        <h2>Langues</h2>
+        <ul>
+            <li>Français – Langue maternelle</li>
+            <li>Anglais – Niveau intermédiaire</li>
+        </ul>
+    </div>
+</body>
+</html>
